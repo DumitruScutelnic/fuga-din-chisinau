@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>Fuga din Chișinău</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Joc satiric: gropi, ruble și un troleibus pe urmele tale.">
+<meta name="theme-color" content="#a9c0d6">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Fuga din Chișinău">
+<link rel="manifest" href="assets/manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icona-180.png">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/gioco3d.css">
+<script type="importmap">{ "imports": { "three": "./assets/three/three.module.js" } }</script>
+</head>
+<body class="menu">
+<canvas id="c" aria-label="Zona de joc"></canvas>
+<div id="pink"></div>
+
+<div id="hud">
+  <div class="left"><b id="dist">0 m</b><span id="rec"></span></div>
+  <div class="right"><b id="bags"></b>
+    <label>Avans<i><i id="gapBar"></i></i></label><label>Turbo<i><i id="dashBar"></i></i></label></div>
+  <div id="mirror"></div>
+  <div id="banner" role="status"></div>
+  <div id="rear">BIIIP!</div>
+  <div id="carShout" role="status">Dați-vă la o parte,
+aici trece om uspeșnîi!</div>
+  <div id="news"><b>RADIO GROAPA</b><p><span id="newsText"></span></p></div>
+</div>
+
+<div id="pads">
+  <button id="bLeft" aria-label="Stânga">◀</button><button id="bRight" aria-label="Dreapta">▶</button>
+  <button id="bDash">Turbo</button><button id="bJump">Salt</button>
+</div>
+
+<div id="intro" hidden><p id="shout" role="status">Aoleu! Vine 4!</p><p class="hint">Atinge ca să sari peste intro</p></div>
+
+<div class="panel" id="start">
+  <h1>Fuga din Chișinău</h1>
+  <button id="play" disabled>Se încarcă drumul…</button>
+  <button id="how" class="alt">Cum se joacă</button>
+  <a class="btn alt" href="2d.html">Versiunea 2D</a>
+</div>
+<div class="panel solid" id="help" hidden>
+  <h2>Cum se joacă</h2>
+  <p>Adună <b>10 saci de ruble</b>, ferește-te de gropi, guri de canal, bariere și mașini. Nu te lăsa prins de troleibusul 4: îl vezi în oglindă. Băltoacele te încetinesc.</p>
+  <p>Bloggerii costă un sac. În schimb, cu filtrul lor gropile dispar.</p>
+  <p><b>Telefon:</b> folosește butoanele sau glisează la stânga și la dreapta ca să schimbi banda, atinge ca să sari, glisează în jos pentru turbo. A doua atingere în aer te duce mai sus.</p>
+  <p><b>Tastatură:</b> săgețile stânga și dreapta, spațiu pentru salt, săgeata în jos pentru turbo, M pentru sunet.</p>
+  <button id="close">Am înțeles</button>
+</div>
+<div class="panel" id="over" hidden>
+  <h2 id="phrase"></h2>
+  <p class="score" id="result"></p>
+  <p id="loot"></p>
+  <button id="retry">Mai încearcă</button>
+</div>
+
+<button id="mute" aria-label="Fără sunet" aria-pressed="false"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="on" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="off" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/></g></svg></button>
+
+<script src="assets/testi.js"></script>
+<script src="assets/schermo.js"></script>
+<script src="assets/suoni.js"></script>
+<script type="module" src="assets/gioco3d.js"></script>
+</body>
+</html>
