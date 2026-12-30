@@ -1,10 +1,10 @@
-# Fuga da Chișinău
+# Fuga din Chișinău
 
 Runner satirico per browser: un eroe in carrozzina, sacchi di rubli da raccogliere, buche, auto spericolate, blogger a pagamento e un filobus sovietico arrugginito (linea 4) alle calcagna. Con 10 sacchi si arriva al livello 2, a Natale.
 
 I testi del gioco sono in rumeno. Personaggi e situazioni sono inventati.
 
-**Gioca:** link in arrivo dopo la pubblicazione.
+**Gioca:** <https://dumitruscutelnic.github.io/fuga-din-chisinau/>
 
 ## Due versioni
 

@@ -252,6 +252,7 @@ const MUSICA = `async (scena, secondi, extra) => {
     s.musica(scena); // prima dello sblocco: non deve suonare né fallire
     const prima = !!c;
     s.sblocca();
+    await new Promise(r => setTimeout(r, 400)); // la voce registrata si carica e si decodifica
     for (let q = passo; q < secondi - 0.01; q += passo) c.suspend(q).then(() => {
       try { batti?.(); extra?.(s, c.currentTime); } finally { vivi.push(vive); c.resume(); }
     });
